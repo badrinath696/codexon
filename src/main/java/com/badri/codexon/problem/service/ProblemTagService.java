@@ -1,6 +1,6 @@
 package com.badri.codexon.problem.service;
 
-import com.badri.codexon.common.exception.ProblemTagNotFoundException;
+import com.badri.codexon.problem.exceptions.ProblemTagNotFoundException;
 import com.badri.codexon.common.exception.TagNotFoundException;
 import com.badri.codexon.problem.dto.requestDto.ProblemTagRequest;
 import com.badri.codexon.problem.dto.responseDto.ProblemTagResponse;
