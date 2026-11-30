@@ -2,7 +2,7 @@ package com.badri.codexon.editorial.service;
 
 import com.badri.codexon.common.enums.ProgramLanguage;
 import com.badri.codexon.common.exception.EditorialNotFoundException;
-import com.badri.codexon.common.exception.ProblemNotFoundException;
+import com.badri.codexon.problem.exceptions.ProblemNotFoundException;
 import com.badri.codexon.editorial.dto.EditorialPatchRequest;
 import com.badri.codexon.editorial.dto.EditorialRequest;
 import com.badri.codexon.editorial.dto.EditorialResponse;

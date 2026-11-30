@@ -4,7 +4,7 @@ import com.badri.codexon.common.dto.PageResponse;
 import com.badri.codexon.common.enums.Difficulty;
 import com.badri.codexon.common.enums.ProblemStatus;
 import com.badri.codexon.common.exception.InvalidSortFieldException;
-import com.badri.codexon.common.exception.ProblemNotFoundException;
+import com.badri.codexon.problem.exceptions.ProblemNotFoundException;
 import com.badri.codexon.example.repository.ExampleRepository;
 import com.badri.codexon.problem.dto.responseDto.ProblemDetailsResponse;
 import com.badri.codexon.problem.dto.responseDto.ProblemListResponse;

@@ -1,8 +1,8 @@
 package com.badri.codexon.problem.service;
 
 import com.badri.codexon.common.enums.ProblemStatus;
-import com.badri.codexon.common.exception.DuplicateProblemException;
-import com.badri.codexon.common.exception.ProblemNotFoundException;
+import com.badri.codexon.problem.exceptions.DuplicateProblemException;
+import com.badri.codexon.problem.exceptions.ProblemNotFoundException;
 import com.badri.codexon.problem.dto.requestDto.ProblemPatchRequest;
 import com.badri.codexon.problem.dto.requestDto.ProblemRequest;
 import com.badri.codexon.problem.dto.responseDto.ProblemResponse;
