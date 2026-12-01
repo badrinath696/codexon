@@ -20,8 +20,8 @@ public class User {
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
     @NotBlank
-    @Size(min = 3, max = 30)
-    @Column(nullable =false,unique =true,length =30)
+    @Size(min = 3, max = 50)
+    @Column(nullable =false,unique =true,length =50)
     private String userName;
     @Email
     @NotBlank
@@ -43,11 +43,16 @@ public class User {
     private Instant updatedAt;
     @Column(name = "last_login_at")
     private Instant lastLoginAt;
-    @Column(name = "solved_problems", nullable = false)
+    @Column(name = "solved_problems")
     private Integer solvedProblems = 0;
-    @Column(name = "attempted_problems", nullable = false)
+    @Column(name = "attempted_problems")
     private Integer attemptedProblems = 0;
     private Integer contestRating;
+
+    private boolean accountEnabled;
+    private boolean accountNonLocked;
+    private boolean credentialsNonExpired;
+    private boolean enabled;
 
     private String profileImageUrl;
 
@@ -57,6 +62,10 @@ public class User {
         this.email=email;
         this.passwordHash=passwordHash;
         this.role=role;
+    }
+
+    public static User register(String userName, String email, String passwordHash,Role role){
+        return new User(userName, email, passwordHash, role);
     }
 
     @PrePersist
